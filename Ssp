@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SSP Panel</title>
+
+<style>
+:root{
+--bg:#050505;
+--panel:#0c0c0c;
+--border:#2a2a2a;
+--soft:#9a9a9a;
+--hover:#1a1a1a;
+}
+
+*{
+box-sizing:border-box;
+font-family:system-ui,Segoe UI,Roboto,Arial,sans-serif;
+}
+
+body{
+margin:0;
+background:var(--bg);
+color:white;
+height:100vh;
+}
+
+.dashboard{
+height:100%;
+background:var(--panel);
+display:flex;
+flex-direction:column;
+animation:fade .6s ease;
+}
+
+@keyframes fade{
+from{opacity:0}
+to{opacity:1}
+}
+
+.topbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:10px 14px;
+border-bottom:1px solid var(--border);
+}
+
+.logo{
+font-size:20px;
+font-weight:700;
+letter-spacing:1px;
+}
+
+.nav{
+display:flex;
+}
+
+.nav button{
+background:#111;
+border:1px solid var(--border);
+color:white;
+padding:8px 16px;
+border-radius:14px;
+cursor:pointer;
+display:flex;
+align-items:center;
+gap:8px;
+transition:.25s ease;
+}
+
+.nav button:hover{
+background:var(--hover);
+transform:translateY(-1px);
+}
+
+.nav svg{
+width:18px;
+height:18px;
+fill:white;
+opacity:.85;
+}
+
+.content{
+flex:1;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:24px;
+animation:slide .4s ease;
+flex-direction:column;
+}
+
+@keyframes slide{
+from{opacity:0;transform:translateY(12px)}
+to{opacity:1;transform:translateY(0)}
+}
+
+.main-text{
+font-size:clamp(28px,6vw,40px);
+font-weight:700;
+}
+
+.divider{
+width:160px;
+height:2px;
+background:white;
+border-radius:2px;
+margin:12px auto 14px; /* centered now */
+}
+
+.desc{
+max-width:560px;
+color:var(--soft);
+font-size:clamp(13px,3.5vw,16px);
+line-height:1.6;
+}
+
+.hidden{
+display:none;
+}
+</style>
+</head>
+
+<body>
+
+<div class="dashboard">
+
+<div class="topbar">
+<div class="logo">SSP</div>
+
+<div class="nav">
+<button onclick="window.open('https://cdn.discordapp.com/attachments/1431010805352235171/1469440602247528703/my_requiers.txt?ex=6987aab4&is=69865934&hm=05fdba91ec9b4989bc30a2d5672c96fb8ab1bb39d46d4b7383524f5dbd870c3b&','_blank')">
+<svg viewBox="0 0 24 24">
+<path d="M8 3h8l5 5v13a1 1 0 0 1-1 1H8a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1zm8 1v4h4"/>
+</svg>
+Scripts
+</button>
+</div>
+</div>
+
+<div class="content">
+<div class="main-text">SSP Private Server-Side</div>
+<div class="divider"></div>
+<div class="desc">
+Secret Service Panel Reimagined is a private Roblox Server-Side only for small amount of people can use.
+</div>
+</div>
+
+</div>
+
+</body>
+</html>
